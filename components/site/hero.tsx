@@ -38,12 +38,12 @@ export function Hero() {
             </p>
             <h1
               id="hero-title"
-              className="display animate-reveal-up text-[clamp(3.25rem,9.5vw,9rem)] text-bone"
+              className="display animate-reveal-up text-[clamp(3.25rem,9.5vw,9rem)]"
               style={{ animationDelay: '300ms' }}
             >
-              <span className="block">Matias</span>
-              <span className="block">
-                Terceros <span className="italic text-silver">Pett</span>
+              <span className="text-polished-silver block pb-[0.08em]">Matias</span>
+              <span className="text-polished-silver block pb-[0.08em]">
+                Terceros <span className="italic">Pett</span>
               </span>
             </h1>
           </div>

@@ -20,9 +20,9 @@ export function SiteFooter() {
           </p>
           <h2
             id="contact-title"
-            className="display max-w-5xl text-balance text-[clamp(3rem,8vw,8.5rem)] text-bone"
+            className="display text-polished-silver max-w-5xl text-balance pb-[0.08em] text-[clamp(3rem,8vw,8.5rem)]"
           >
-            {"Let's"} build something <span className="italic text-silver">monumental.</span>
+            {"Let's"} build something <span className="italic">monumental.</span>
           </h2>
           <div className="flex flex-wrap items-center gap-8">
             <OutlineLink href="/#work">Explore the work</OutlineLink>

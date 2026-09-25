@@ -32,14 +32,14 @@ export function HeroMedia() {
     <div className="pointer-events-none absolute inset-0 overflow-hidden">
       <div ref={layerRef} className="absolute inset-0 will-change-transform">
         <div className="absolute inset-y-0 right-0 w-full md:w-[82%] lg:w-[74%] [mask-image:linear-gradient(to_bottom,black_45%,transparent_92%)] md:[mask-image:linear-gradient(to_right,transparent_0%,black_28%,black_85%,transparent_100%),linear-gradient(to_bottom,black_70%,transparent_100%)] md:[mask-composite:intersect]">
-          <div className="animate-settle absolute inset-0">
+          <div className="animate-camera-pullback absolute inset-0">
             <Image
-              src="/images/david-black-marble.jpg"
-              alt="Michelangelo's David rendered in black marble, lit from above with dramatic chiaroscuro"
+              src="/images/hades-black-marble.jpg"
+              alt="Bearded head of Lord Hades carved in veined black marble, eyes closed, dark tears running through the beard"
               fill
               priority
               sizes="(min-width: 1024px) 74vw, (min-width: 768px) 82vw, 100vw"
-              className="object-cover object-[46%_18%] md:object-[50%_22%]"
+              className="object-cover object-[50%_40%] md:object-contain md:object-center"
             />
           </div>
 

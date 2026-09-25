@@ -12,10 +12,10 @@ export function WorkIndex() {
             numeral="I"
             eyebrow="Selected Work"
             title={
-              <>
-                Ideas with <span className="italic text-silver">commercial</span> weight and
-                artistic consequence.
-              </>
+              <span className="text-polished-silver">
+                Ideas with <span className="italic">commercial</span> weight and artistic
+                consequence.
+              </span>
             }
           />
         </Reveal>
@@ -24,7 +24,12 @@ export function WorkIndex() {
           {disciplineIndex.map((item, i) => (
             <li key={item.numeral} className="bg-night">
               <Reveal delay={i * 90} className="h-full">
-                <article className="group/card relative flex h-full min-h-72 flex-col justify-between overflow-hidden p-7 transition-colors duration-1000 ease-(--ease-museum) hover:bg-obsidian lg:min-h-96">
+                <article className="group/card relative isolate flex h-full min-h-72 flex-col justify-between overflow-hidden p-7 lg:min-h-96">
+                  <span
+                    aria-hidden="true"
+                    className="marble absolute inset-0 -z-10 opacity-0 transition-opacity duration-1000 ease-(--ease-museum) group-hover/card:opacity-100"
+                    style={{ backgroundPosition: `0 0, 0 0, ${i * -280}px ${i * -190}px` }}
+                  />
                   <span
                     aria-hidden="true"
                     className="absolute inset-x-0 top-0 h-px origin-left scale-x-0 bg-wine-line transition-transform duration-1000 ease-(--ease-museum) group-hover/card:scale-x-100"

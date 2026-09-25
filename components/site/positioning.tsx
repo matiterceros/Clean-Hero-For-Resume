@@ -5,7 +5,7 @@ const axes = ['Marketing', 'Commercial Strategy', 'Design', 'Art']
 
 export function Positioning() {
   return (
-    <section id="about" aria-labelledby="about-title" className="bg-obsidian py-(--section-y)">
+    <section id="about" aria-labelledby="about-title" className="marble py-(--section-y)">
       <div className="frame">
         <Reveal>
           <p className="eyebrow flex items-center gap-4 text-ash">
@@ -21,10 +21,10 @@ export function Positioning() {
           <Reveal className="md:col-span-8">
             <h2
               id="about-title"
-              className="display text-balance text-[clamp(2.5rem,6vw,6rem)] text-bone"
+              className="display text-polished-silver text-balance pb-[0.08em] text-[clamp(2.5rem,6vw,6rem)]"
             >
-              The commercial value of an idea, and its{' '}
-              <span className="italic text-silver">artistic</span> value — held in the same hand.
+              The commercial value of an idea, and its <span className="italic">artistic</span>{' '}
+              value — held in the same hand.
             </h2>
           </Reveal>
 
