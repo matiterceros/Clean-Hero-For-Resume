@@ -1,0 +1,260 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-cormorant), 'Times New Roman', serif;
+
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+
+  /* Brand palette */
+  --color-night: var(--night);
+  --color-obsidian: var(--obsidian);
+  --color-charcoal: var(--charcoal);
+  --color-wine: var(--wine);
+  --color-wine-line: var(--wine-line);
+  --color-bone: var(--bone);
+  --color-silver: var(--silver);
+  --color-ash: var(--ash);
+
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+
+  --ease-museum: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:root {
+  color-scheme: dark;
+
+  --night: #0a0a0a;
+  --obsidian: #111111;
+  --charcoal: #1a1a1a;
+  --wine: #3a1118;
+  --wine-line: #5c1b26;
+  --bone: #e8e4dc;
+  --silver: #a8a39a;
+  --ash: #8a857d;
+
+  --background: var(--night);
+  --foreground: var(--bone);
+  --card: var(--obsidian);
+  --card-foreground: var(--bone);
+  --popover: var(--obsidian);
+  --popover-foreground: var(--bone);
+  --primary: var(--bone);
+  --primary-foreground: var(--night);
+  --secondary: var(--charcoal);
+  --secondary-foreground: var(--bone);
+  --muted: var(--charcoal);
+  --muted-foreground: var(--ash);
+  --accent: var(--wine);
+  --accent-foreground: var(--bone);
+  --destructive: #8c2a2a;
+  --border: rgb(232 228 220 / 0.12);
+  --input: rgb(232 228 220 / 0.16);
+  --ring: rgb(232 228 220 / 0.6);
+  --radius: 0.125rem;
+
+  /* Spacing system */
+  --gutter: clamp(1.25rem, 4vw, 4.5rem);
+  --section-y: clamp(6rem, 14vw, 13rem);
+  --nav-h: 4.5rem;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: var(--nav-h);
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-feature-settings: 'ss01', 'cv11';
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background: var(--wine);
+    color: var(--bone);
+  }
+  :focus-visible {
+    outline: 1px solid var(--bone);
+    outline-offset: 4px;
+  }
+}
+
+@layer components {
+  .frame {
+    width: 100%;
+    margin-inline: auto;
+    max-width: 120rem;
+    padding-inline: var(--gutter);
+  }
+
+  .eyebrow {
+    font-family: var(--font-sans);
+    font-size: 0.6875rem;
+    font-weight: 500;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+  }
+
+  .display {
+    font-family: var(--font-serif);
+    font-weight: 300;
+    letter-spacing: -0.02em;
+    line-height: 0.92;
+  }
+
+  .hairline {
+    height: 1px;
+    background: linear-gradient(
+      to right,
+      transparent,
+      rgb(232 228 220 / 0.18) 12%,
+      rgb(232 228 220 / 0.18) 88%,
+      transparent
+    );
+  }
+}
+
+@layer utilities {
+  .grain {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E");
+  }
+}
+
+/* Motion principles: slow, elegant, intentional */
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 1.25rem, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes reveal-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes settle {
+  from {
+    transform: scale(1.08);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes light-pass {
+  0%,
+  100% {
+    transform: translate3d(-18%, -6%, 0);
+    opacity: 0.35;
+  }
+  50% {
+    transform: translate3d(14%, 4%, 0);
+    opacity: 0.7;
+  }
+}
+
+@keyframes draw-line {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes draw-line-y {
+  from {
+    transform: scaleY(0);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+
+.animate-reveal-up {
+  animation: reveal-up 1.6s var(--ease-museum) both;
+}
+.animate-reveal-fade {
+  animation: reveal-fade 2.2s var(--ease-museum) both;
+}
+.animate-settle {
+  animation: settle 3.6s var(--ease-museum) both;
+}
+.animate-light-pass {
+  animation: light-pass 18s ease-in-out infinite;
+}
+.animate-draw-line {
+  transform-origin: left;
+  animation: draw-line 2.4s var(--ease-museum) both;
+}
+.animate-draw-line-y {
+  transform-origin: top;
+  animation: draw-line-y 2.4s var(--ease-museum) both;
+}
+
+[data-reveal] {
+  opacity: 0;
+  transform: translate3d(0, 1.5rem, 0);
+  transition:
+    opacity 1.4s var(--ease-museum),
+    transform 1.4s var(--ease-museum);
+}
+[data-reveal='visible'] {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  [data-reveal] {
+    opacity: 1;
+    transform: none;
+  }
+}
