@@ -1,33 +1,25 @@
 # Clean-Hero-For-Resume
 
-This is a [Next.js](https://nextjs.org) project bootstrapped with [v0](https://v0.app).
+<img width="1347" height="603" alt="image" src="https://github.com/user-attachments/assets/ec30283a-3511-4091-ae2d-5b60ff7c2813" />
 
-## Built with v0
+Epic Resume Hero — Interactive Component
 
-This repository is linked to a [v0](https://v0.app) project. You can continue developing by visiting the link below -- start new chats to make changes, and v0 will push commits directly to this repo. Every merge to `main` will automatically deploy.
+An interactive prototype of the main Hero section for my personal portfolio/resume, designed to communicate my value proposition immediately and memorably.
+🔗 View Live Interactive Demo (https://v0-lordhadescleanresume.vercel.app/)
 
-[Continue working on v0 →](https://v0.app/chat/projects/prj_pGDBPrb45suFgbCuiOA3UVwB20cH)
+🎯 The Design Challenge
 
-## Getting Started
+Recruiters and design leaders often spend just a few seconds scanning a resume. The goal of this component was to create a strong first impression with clear visual hierarchy and subtle micro-interactions that invite exploration without sacrificing readability.
 
-First, run the development server:
+💡 Key UX / UI Decisions
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-```
+• Hierarchy & Scannability: Strong typographic contrast to highlight my role, core focus, and primary call-to-action in under 3 seconds.
+• Purposeful Micro-interactions: Smooth hover states and entrance transitions that add polish and dynamism without distracting from the content.
+• Responsive Layout: Fluid adaptation across desktop and mobile viewports while preserving visual balance and legibility.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+🛠️ Design Engineering Workflow
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-## Learn More
-
-To learn more, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-- [v0 Documentation](https://v0.app/docs) - learn about v0 and how to use it.
+This project reflects my rapid iteration process bridging design and front-end code:
+1. Visual Conceptualization: Exploring layout structure and visual rhythm in Framer.
+2. AI-Assisted Code Prototyping: Translating visual decisions into production-ready components using v0 by Vercel (React / Tailwind CSS).
+3. Version Control & Deployment: Continuous integration between GitHub and Vercel for live testing.
